@@ -1,0 +1,206 @@
+body {
+  background: linear-gradient(135deg, #f5f5f5, #f5f5f5);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding-bottom: 140px;
+}
+
+main {
+  padding: 20px;
+}
+
+h1 {
+  color: #fc667f;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+p.subtitle {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.lista-musicas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.musica-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.musica-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.capa-musica {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.infos {
+  display: flex;
+  flex-direction: column;
+}
+
+.nome-musica, .nome-artista {
+  color: #333;
+  font-size: 14px;
+}
+
+.nome-musica:hover, .nome-artista:hover {
+  color: #fc667f;
+  text-decoration: underline;
+}
+
+.musica-item i {
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: 20px;
+  transition: transform 0.2s, color 0.2s;
+  color: #fc667f;
+}
+
+.musica-item i.fa-regular {
+  color: #fff;
+}
+
+.musica-item i:hover {
+  transform: scale(1.2);
+}
+
+.musica-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.musica-item:hover .nome-musica,
+.musica-item:hover .nome-artista {
+  color: #ff7ea6;
+}
+
+button.voltar-home {
+  display: inline-block;
+  margin: 30px auto 0;
+  padding: 10px 20px;
+  background: #fc667f;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button.voltar-home:hover {
+  background: #ff7ea6;
+  transform: scale(1.05);
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #f1f1f1;
+  padding: 10px 20px;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.player {
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+
+.faixa {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.capa-musica {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.infos-musica {
+  display: flex;
+  flex-direction: column;
+}
+
+.infos-musica strong {
+  font-size: 16px;
+  color: #121212;
+}
+
+.infos-musica span {
+  font-size: 14px;
+  color: #666;
+}
+
+.controles {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.controles button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  color: #fc667f;
+  transition: transform 0.2s;
+}
+
+.controles button:hover {
+  transform: scale(1.2);
+}
+
+.volume-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 10px;
+}
+
+.volume-container i {
+  color: #fc667f;
+  font-size: 20px;
+}
+
+.volume-slider {
+  width: 80px;
+  height: 6px;
+  background: #eee;
+  border-radius: 6px;
+  position: relative;
+  cursor: pointer;
+}
+
+.volume-fill {
+  width: 70%;
+  height: 100%;
+  background: #fc667f;
+  border-radius: 6px;
+}

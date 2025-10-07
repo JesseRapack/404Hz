@@ -1,0 +1,518 @@
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding-bottom: 140px;
+}
+
+header.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #f5f5f5;
+  color: #fc667f;
+}
+
+.logo-site {
+  display: flex;
+  align-items: center;
+}
+
+.logo-site .logo {
+  width: 100px;
+  height: 80px;
+}
+
+.search {
+  display: flex;
+  gap: 5px;
+}
+
+.search input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #fc667f;
+  background-color: #f0f0f0;
+  outline: none;
+}
+
+.search button {
+  background-color: #fc667f;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 12px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.search button:hover {
+  transform: scale(1.05);
+}
+
+.destaque {
+  padding: 20px;
+}
+
+.destaque h1,
+.top404-info h2,
+.zona-morta h2 {
+  color: #fc667f;
+}
+
+.sugestoes-container summary {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 6px 12px;
+  background: #ff7ea6;
+  color: white;
+  border-radius: 8px;
+  list-style: none;
+}
+
+.lista-sugestoes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 600px;
+  margin: 10px auto;
+  padding-right: 4px;
+  box-sizing: border-box;
+
+  max-height: 250px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.lista-sugestoes::-webkit-scrollbar {
+  width: 8px;
+}
+
+.lista-sugestoes::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.lista-sugestoes::-webkit-scrollbar-thumb {
+  background: #ff7ea6;
+  border-radius: 10px;
+}
+
+.lista-sugestoes::-webkit-scrollbar-thumb:hover {
+  background: #fc4c69;
+}
+
+.musica-pequena {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 10px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.musica-pequena img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.musica-pequena span {
+  font-size: 14px;
+  color: #333;
+  transition: color 0.2s;
+}
+
+.musica-pequena:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.musica-pequena:hover span {
+  color: #ff7ea6;
+}
+
+.top404-botao {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #ffe4ec;
+  padding: 10px;
+  margin-top: 30px;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+}
+
+.top404-botao img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.top404-botao-info h2 {
+  color: #fc667f;
+  margin: 0 0 5px 0;
+}
+
+.top404-botao-info p {
+  color: #121212;
+  margin: 0;
+}
+
+.top404-botao:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  background: #e79fab;
+}
+
+.zona-morta h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.albuns-personalizados {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.albuns-personalizados .album {
+  width: calc(33.33% - 20px);
+  max-width: 250px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.albuns-personalizados .album:hover {
+  transform: scale(1.05);
+}
+
+.albuns-personalizados .album h3 {
+  color: #fc667f;
+  margin: 5px 0 2px;
+}
+
+.albuns-personalizados .album img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.albuns-usuario {
+  padding: 20px;
+}
+
+.linha-albuns {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.album-usuario {
+  flex: 1 1 calc(33.33% - 15px);
+  max-width: 200px;
+  min-width: 150px;
+  text-align: center;
+  background-color: #e79fab;
+  border-radius: 10px;
+  padding: 5px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.album-usuario:hover {
+  transform: scale(1.05);
+}
+
+.album-usuario img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #f1f1f1;
+  padding: 10px 20px;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.player {
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+
+.faixa {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.capa-musica {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.infos-musica {
+  display: flex;
+  flex-direction: column;
+}
+
+.infos-musica strong {
+  font-size: 16px;
+  color: #121212;
+}
+
+.infos-musica span {
+  font-size: 14px;
+  color: #666;
+}
+
+.controles {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.controles button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  color: #fc667f;
+  transition: transform 0.2s;
+}
+
+.controles button:hover {
+  transform: scale(1.2);
+}
+
+.volume-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 10px;
+}
+
+.volume-container i {
+  color: #fc667f;
+  font-size: 20px;
+}
+
+.volume-slider {
+  width: 80px;
+  height: 6px;
+  background: #eee;
+  border-radius: 6px;
+  position: relative;
+  cursor: pointer;
+}
+
+.volume-fill {
+  width: 70%;
+  height: 100%;
+  background: #fc667f;
+  border-radius: 6px;
+}
+
+.top404 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.top404 img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.top404-info h2 {
+  color: #fc667f;
+  margin: 0 0 5px 0;
+}
+
+.top404-info p {
+  color: #121212;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .albuns-personalizados .album,
+  .album-usuario {
+    width: calc(50% - 15px);
+  }
+}
+
+@media (max-width: 480px) {
+  .albuns-personalizados .album,
+  .album-usuario {
+    width: 100%;
+  }
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-actions .user-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.user-actions .user-img:hover {
+    transform: scale(1.1); /* efeito de hover */
+}
+
+.user-actions .btn-header {
+    background-color: #fc667f;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 12px;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    transition: transform 0.2s;
+}
+
+.user-actions .btn-header:hover {
+    transform: scale(1.05);
+}
+
+.login-container {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 25px 20px;
+    background: #f5f5f5;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Título do formulário */
+.login-container h2 {
+    color: #fc667f;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Mensagem de sucesso */
+.success-message {
+    color: green;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Container da foto do usuário */
+.profile-photo-container {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.profile-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fc667f;
+}
+
+/* Cada grupo de input */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Inputs de texto, email, password e file */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="file"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #fc667f;
+    border-radius: 20px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group input[type="file"] {
+    padding: 3px 6px; /* padding menor para o file input */
+}
+
+/* Botão salvar */
+.btn-save {
+    width: 100%;
+    padding: 10px 0;
+    background-color: #fc667f;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-save:hover {
+    transform: scale(1.05);
+}
+
+/* Formulário deletar conta */
+.delete-form {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Botão deletar */
+.btn-delete {
+    width: 100%;
+    padding: 10px 0;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-delete:hover {
+    transform: scale(1.05);
+}
